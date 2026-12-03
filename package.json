@@ -22,7 +22,7 @@
 		"vite-plugin-mkcert": "^2.1.0"
 	},
 	"dependencies": {
-		"@storyblok/api-client": "^0.14.1",
+		"@storyblok/api-client": "^0.15.0",
 		"@storyblok/svelte": "^8.0.0"
 	}
 }
