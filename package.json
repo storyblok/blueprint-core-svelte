@@ -23,6 +23,6 @@
 	},
 	"dependencies": {
 		"@storyblok/api-client": "^0.15.0",
-		"@storyblok/svelte": "^8.0.0"
+		"@storyblok/svelte": "^8.0.1"
 	}
 }
